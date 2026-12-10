@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Gulmarg snow peaks and gondola cable car illustration">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f3d75"/>
+      <stop offset="55%" stop-color="#2980b9"/>
+      <stop offset="100%" stop-color="#a8d8f0"/>
+    </linearGradient>
+    <linearGradient id="snowGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dceefa"/>
+    </linearGradient>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a2b48"/>
+      <stop offset="100%" stop-color="#2c4a70"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f7fc"/>
+      <stop offset="100%" stop-color="#d4e6f4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <circle cx="960" cy="135" r="56" fill="#fde68a" opacity="0.92"/>
+  <circle cx="960" cy="135" r="88" fill="#fef3c7" opacity="0.22"/>
+  <!-- Distant peaks -->
+  <polygon points="0,440 180,210 360,370 540,165 760,360 950,190 1200,410 1200,520 0,520" fill="url(#ridge)" opacity="0.88"/>
+  <!-- Snow caps -->
+  <polygon points="540,165 470,252 515,245 552,275 595,240 628,255" fill="url(#snowGrad)"/>
+  <polygon points="950,190 880,272 925,260 960,290 1010,255 1042,274" fill="url(#snowGrad)"/>
+  <polygon points="180,210 115,295 162,282 195,305 245,280" fill="url(#snowGrad)"/>
+  <!-- Mid-ground snowy slope -->
+  <path d="M0,445 Q310,365 620,430 T1200,400 L1200,675 L0,675 Z" fill="url(#meadow)"/>
+  <!-- Foreground snow slope -->
+  <path d="M0,530 Q360,475 740,545 T1200,515 L1200,675 L0,675 Z" fill="#ffffff" opacity="0.92"/>
+  <!-- Gondola cable -->
+  <line x1="90" y1="120" x2="1120" y2="335" stroke="#1a2b48" stroke-width="4" opacity="0.75"/>
+  <line x1="90" y1="132" x2="1120" y2="347" stroke="#334e70" stroke-width="2" opacity="0.5"/>
+  <!-- Gondola cabin -->
+  <g transform="translate(640,222)">
+    <line x1="28" y1="0" x2="28" y2="28" stroke="#1a2b48" stroke-width="4"/>
+    <rect x="2" y="28" width="52" height="40" rx="10" fill="#f7ca0b" stroke="#1a2b48" stroke-width="3"/>
+    <rect x="10" y="36" width="16" height="14" rx="3" fill="#e0f2fe"/>
+    <rect x="30" y="36" width="16" height="14" rx="3" fill="#e0f2fe"/>
+    <rect x="2" y="55" width="52" height="13" rx="4" fill="#1a2b48"/>
+  </g>
+  <!-- Pine trees left -->
+  <g fill="#164e3f">
+    <polygon points="95,525 130,410 165,525"/>
+    <polygon points="150,535 190,395 230,535"/>
+    <polygon points="215,545 248,440 281,545"/>
+    <polygon points="990,520 1030,385 1070,520"/>
+    <polygon points="1060,532 1098,415 1136,532"/>
+  </g>
+</svg>
