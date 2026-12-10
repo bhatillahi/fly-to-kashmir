@@ -8,7 +8,7 @@ const SITE_CONFIG = {
   phoneTel: "+916005703974",
   whatsappDigits: "916005703974",
   email: "hello@flytokashmir.in",
-  address: "Sopore, Jammu and Kashmir 193201",
+  address: "Tarzoo, Sopore, Jammu and Kashmir 193201",
   regBadge: "J&K Tourism Reg: Update With Your Reg ID"
 };
 
