@@ -158,6 +158,10 @@ const FAQS = [
   {
     q: "Can I customize hotels, houseboats, or trip duration?",
     a: "Yes. Every Fly to Kashmir package can be customized for budget, 4-star, or luxury hotels, specific houseboats, or additional nights in Doodhpathri, Yusmarg, or Gurez."
+  },
+  {
+    q: "Where is Fly to Kashmir located and do you offer Srinagar Airport pickup?",
+    a: "Fly to Kashmir is based in Tarzoo, Sopore, Jammu and Kashmir (193201) and operates 24/7 private chauffeur-driven pickups directly from Srinagar Airport (SXR), Jammu Railway Station, and across all Kashmir valleys."
   }
 ];
 
@@ -288,16 +292,18 @@ function renderFleet() {
 function renderFaqs() {
   const list = document.getElementById("faqList");
   if (!list) return;
-  list.innerHTML = FAQS.map(
-    (item, idx) => `
-      <div class="faq-item ${idx === 0 ? "open" : ""}">
-        <button class="faq-q" type="button">
-          <span>${item.q}</span>
-          <i class="fa-solid fa-chevron-down"></i>
-        </button>
-        <div class="faq-a">${item.a}</div>
-      </div>`
-  ).join("");
+  if (!list.querySelector(".faq-item")) {
+    list.innerHTML = FAQS.map(
+      (item, idx) => `
+        <div class="faq-item ${idx === 0 ? "open" : ""}">
+          <button class="faq-q" type="button">
+            <span>${item.q}</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-a">${item.a}</div>
+        </div>`
+    ).join("");
+  }
 
   list.querySelectorAll(".faq-q").forEach((btn) => {
     btn.addEventListener("click", () => {

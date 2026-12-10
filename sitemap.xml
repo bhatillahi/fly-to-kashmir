@@ -1,9 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://bhatillahi.github.io/fly-to-kashmir/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://bhatillahi.github.io/fly-to-kashmir/assets/logo.png?v=3</image:loc>
+      <image:title>Fly To Kashmir Tour &amp; Travel Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bhatillahi.github.io/fly-to-kashmir/assets/hero.jpg</image:loc>
+      <image:title>Dal Lake Srinagar Shikara &amp; Houseboats — Fly to Kashmir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bhatillahi.github.io/fly-to-kashmir/assets/gulmarg.jpg</image:loc>
+      <image:title>Gulmarg Gondola &amp; Snow Slopes Kashmir Tour</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bhatillahi.github.io/fly-to-kashmir/assets/pahalgam.jpg</image:loc>
+      <image:title>Pahalgam Lidder River Valley Kashmir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bhatillahi.github.io/fly-to-kashmir/assets/houseboat.jpg</image:loc>
+      <image:title>Dal &amp; Nigeen Lake Heritage Houseboats</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bhatillahi.github.io/fly-to-kashmir/assets/gurez.jpg</image:loc>
+      <image:title>Gurez Valley &amp; Habba Khatoon Tour Package</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://bhatillahi.github.io/fly-to-kashmir/assets/ladakh.jpg</image:loc>
+      <image:title>Pangong Lake Leh Ladakh Overland Tour</image:title>
+    </image:image>
   </url>
 </urlset>

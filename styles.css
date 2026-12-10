@@ -1093,6 +1093,45 @@ img {
   margin-top: 16px;
 }
 
+/* Destinations SEO Guide Grid */
+.dest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+.dest-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.dest-card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+}
+
+.dest-body {
+  padding: 18px;
+}
+
+.dest-body h3 {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  color: var(--navy);
+}
+
+.dest-body p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
 /* Floating Call + WhatsApp & Mobile Sticky Bar */
 .floating-call {
   position: fixed;
