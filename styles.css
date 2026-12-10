@@ -120,11 +120,10 @@ img {
 }
 
 .brand-img {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  object-fit: cover;
-  border: 2px solid var(--gold);
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: contain;
   box-shadow: var(--shadow-sm);
 }
 
@@ -1067,10 +1066,10 @@ img {
 }
 
 .kp-header img {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  object-fit: cover;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: contain;
 }
 
 .kp-row {
