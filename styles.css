@@ -648,14 +648,14 @@ img {
 }
 
 .pkg-price strong {
-  font-size: 1.28rem;
+  font-size: 1.02rem;
   font-weight: 800;
   color: var(--ocean);
 }
 
 .pkg-actions {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: auto 1fr 1.15fr;
   gap: 8px;
   margin-top: 14px;
 }
@@ -1035,7 +1035,82 @@ img {
   display: block;
 }
 
-/* Floating WhatsApp & Mobile Sticky Bar */
+/* Verified Local Business Card (Google Profile Style) */
+.kp-card {
+  background: #FFFFFF;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: var(--shadow-lg);
+}
+
+.kp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #E0F2FE;
+  color: var(--ocean);
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 5px 12px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.kp-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 14px;
+}
+
+.kp-header img {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.kp-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.kp-row strong {
+  color: var(--navy);
+  display: block;
+}
+
+.kp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+/* Floating Call + WhatsApp & Mobile Sticky Bar */
+.floating-call {
+  position: fixed;
+  right: 90px;
+  bottom: 22px;
+  z-index: 90;
+  width: 58px;
+  height: 58px;
+  border-radius: 999px;
+  background: var(--ocean);
+  color: #FFFFFF;
+  display: grid;
+  place-items: center;
+  font-size: 1.4rem;
+  box-shadow: 0 10px 26px rgba(32, 116, 177, 0.42);
+}
+
 .floating-wa {
   position: fixed;
   right: 22px;
@@ -1100,7 +1175,8 @@ img {
     grid-template-columns: 1fr;
   }
 
-  .floating-wa {
+  .floating-wa,
+  .floating-call {
     display: none;
   }
 

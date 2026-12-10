@@ -8,7 +8,7 @@ const SITE_CONFIG = {
   phoneTel: "+918492922783",
   whatsappDigits: "918492922783",
   email: "hello@flytokashmir.in",
-  address: "Srinagar & Sopore, Jammu & Kashmir 193201",
+  address: "Tarzoo - Sopore Rd, Amberpora, Sopore, Jammu & Kashmir 193201",
   regBadge: "J&K Tourism Reg: Update With Your Reg ID"
 };
 
@@ -20,9 +20,8 @@ const PACKAGES = [
     duration: "4 Nights / 5 Days",
     title: "Kashmir Escape: Srinagar, Gulmarg & Pahalgam",
     route: "Srinagar (2N) • Pahalgam (1N) • Dal Houseboat (1N)",
-    image: "assets/gulmarg.svg",
-    price: 13999,
-    inclusions: ["3★ Hotels & Houseboat", "Private Cab", "Breakfast & Dinner", "Shikara Ride"],
+    image: "assets/gulmarg.jpg",
+    inclusions: ["Welcome Kahwa", "3★ Hotels & Houseboat", "Private Cab", "Breakfast & Dinner", "Shikara Ride"],
     itinerary: [
       { day: "Day 1", title: "Arrive Srinagar & Dal Lake Shikara Ride", desc: "Airport pickup, check-in at your Dal/Nigeen houseboat, and sunset Shikara cruise across floating gardens." },
       { day: "Day 2", title: "Srinagar to Gulmarg Meadow Excursion", desc: "Scenic drive past Tangmarg pine forests, Gondola Phase 1 & 2 sightseeing, and evening return to Srinagar." },
@@ -40,8 +39,7 @@ const PACKAGES = [
     title: "Romantic Kashmir Honeymoon & Houseboat Retreat",
     route: "Srinagar (2N) • Gulmarg (1N) • Pahalgam (1N) • Houseboat (1N)",
     image: "assets/houseboat.jpg",
-    price: 18499,
-    inclusions: ["4★ Boutique Stays", "Decorated Houseboat", "Private Sedan/SUV", "Candlelight Dinner"],
+    inclusions: ["4★ Boutique Stays", "Decorated Houseboat", "Private Cab", "Candlelight Dinner"],
     itinerary: [
       { day: "Day 1", title: "Arrival & Private Nigeen Houseboat Check-In", desc: "Warm welcome at Srinagar Airport, floral bed setup, and private evening Shikara ride." },
       { day: "Day 2", title: "Srinagar Heritage & Mughal Gardens", desc: "Explore Pari Mahal, Chashme Shahi, Nishat Bagh, and lakeside cafés along Boulevard Road." },
@@ -60,7 +58,6 @@ const PACKAGES = [
     title: "Grand Kashmir Family Tour & Doodhpathri",
     route: "Srinagar (3N) • Pahalgam (1N) • Sonamarg / Doodhpathri • Houseboat (1N)",
     image: "assets/pahalgam.jpg",
-    price: 21999,
     inclusions: ["Spacious Innova / SUV", "Family Rooms", "All Breakfasts & Dinners", "24/7 Coordinator"],
     itinerary: [
       { day: "Day 1", title: "Arrival & Relaxed Dal Lake Evening", desc: "Private airport pickup and comfortable check-in suited for kids and elders." },
@@ -74,14 +71,49 @@ const PACKAGES = [
     note: "Ideal pace for families traveling with children and senior citizens."
   },
   {
+    id: "gurez-5n6d",
+    category: "offbeat",
+    tag: "Offbeat Paradise",
+    duration: "5 Nights / 6 Days",
+    title: "Gurez Valley & Habba Khatoon Expedition",
+    route: "Srinagar (2N) • Dawar / Gurez (2N) • Razdan Pass • Houseboat (1N)",
+    image: "assets/gurez.jpg",
+    inclusions: ["SUV / 4x4 Transfers", "Log Cabins & Stays", "All Meals Included", "Bonfire Evening"],
+    itinerary: [
+      { day: "Day 1", title: "Srinagar Arrival & Dal Lake Evening", desc: "Airport pickup, traditional Kahwa welcome, and evening Shikara ride." },
+      { day: "Day 2", title: "Srinagar to Gurez via Razdan Pass", desc: "Drive past Wular Lake and Bandipora over scenic Razdan Pass into Dawar." },
+      { day: "Day 3", title: "Tulail Valley & Kishanganga River", desc: "Explore wooden log villages, Habba Khatoon peak views, and riverside meadows." },
+      { day: "Day 4", title: "Gurez to Srinagar Return", desc: "Morning tea amidst pine ridges before returning to Srinagar city." },
+      { day: "Day 5", title: "Local Mughal Gardens & Shopping", desc: "Visit Nishat, Shalimar, and local handicraft markets." },
+      { day: "Day 6", title: "Srinagar Airport Departure", desc: "Private transfer to Srinagar Airport." }
+    ],
+    note: "Best operated May through October when Razdan Pass is open."
+  },
+  {
+    id: "gulmarg-snow-3n4d",
+    category: "offbeat",
+    tag: "Winter & Snow",
+    duration: "3 Nights / 4 Days",
+    title: "Gulmarg Ski & Snow Adventure",
+    route: "Srinagar (1N) • Gulmarg (2N)",
+    image: "assets/gulmarg_snow.jpg",
+    inclusions: ["Heated Cab Transfers", "Gulmarg Stay", "Gondola Guidance", "Breakfast & Dinner"],
+    itinerary: [
+      { day: "Day 1", title: "Srinagar Arrival & Boulevard Walk", desc: "Pickup from Srinagar Airport and relaxed lakefront evening." },
+      { day: "Day 2", title: "Gulmarg Snow Slope & Gondola Ride", desc: "Transfer to Gulmarg with Gondola Phase 1 & 2 assistance and snow sports." },
+      { day: "Day 3", title: "Ski Practice / Apharwat Views", desc: "Full snow day in Gulmarg with instructor/gear coordination on request." },
+      { day: "Day 4", title: "Srinagar Airport Drop", desc: "Scenic morning return directly to Srinagar Airport." }
+    ],
+    note: "Chain-cab support from Tangmarg is coordinated transparently during heavy snowfall."
+  },
+  {
     id: "ladakh-7n8d",
     category: "ladakh",
     tag: "High-Altitude",
     duration: "7 Nights / 8 Days",
     title: "Srinagar to Leh Ladakh Overland Adventure",
     route: "Srinagar (1N) • Kargil (1N) • Leh (3N) • Nubra (1N) • Pangong (1N)",
-    image: "assets/cab.jpg",
-    price: 27999,
+    image: "assets/ladakh.jpg",
     inclusions: ["Innova / Xylo SUV", "Inner Line Permits", "MAP Meal Plan", "Oxygen Backup"],
     itinerary: [
       { day: "Day 1", title: "Arrive Srinagar & Dal Lake Stay", desc: "Acclimatize gently in Srinagar with a calm lakeside evening." },
@@ -99,10 +131,10 @@ const PACKAGES = [
 
 const FLEET_DATA = {
   driver: [
-    { name: "Sedan (Swift Dzire / Toyota Etios)", desc: "1–4 Passengers • Airport Transfers & Valley Sightseeing", rate: "₹2,600 / day" },
-    { name: "SUV (Toyota Innova / Maruti Ertiga)", desc: "4–6 Passengers • Comfortable Family Mountain Trips", rate: "₹3,600 / day" },
-    { name: "Premium SUV (Innova Crysta)", desc: "6–7 Passengers • Extra Legroom & Highway Comfort", rate: "₹4,500 / day" },
-    { name: "Tempo Traveller (12–17 Seater)", desc: "Large Groups & Friends • Pushback Seats & Roof Carrier", rate: "₹6,500 / day" }
+    { name: "Sedan (Swift Dzire / Toyota Etios)", desc: "1–4 Passengers • Airport Transfers & Valley Sightseeing", rate: "You will get all the info." },
+    { name: "SUV (Toyota Innova / Maruti Ertiga)", desc: "4–6 Passengers • Comfortable Family Mountain Trips", rate: "You will get all the info." },
+    { name: "Premium SUV (Innova Crysta)", desc: "6–7 Passengers • Extra Legroom & Highway Comfort", rate: "You will get all the info." },
+    { name: "Tempo Traveller (12–17 Seater)", desc: "Large Groups & Friends • Pushback Seats & Roof Carrier", rate: "You will get all the info." }
   ]
 };
 
@@ -174,15 +206,16 @@ function renderPackages(filter = "all") {
           </div>
           <div class="pkg-price-row">
             <div class="pkg-price">
-              <small>Starting from</small>
-              <strong>₹${p.price.toLocaleString("en-IN")}</strong>
+              <small>Package Overview &amp; Custom Quote</small>
+              <strong>You will get all the info.</strong>
             </div>
-            <span style="font-size: 0.78rem; color: var(--muted);">per person*</span>
+            <span style="font-size: 0.78rem; color: var(--muted);">Custom Trip</span>
           </div>
           <div class="pkg-actions">
-            <button class="btn btn-outline" type="button" onclick="openItinerary('${p.id}')">View Itinerary</button>
-            <a class="btn btn-whatsapp" href="${buildWhatsAppUrl(`Hi Fly to Kashmir, please share a quote for: ${p.title} (${p.duration}).`)}" target="_blank" rel="noopener">
-              <i class="fa-brands fa-whatsapp"></i> Book Now
+            <a class="btn btn-navy" href="tel:${SITE_CONFIG.phoneTel}" aria-label="Call Now"><i class="fa-solid fa-phone"></i> Call</a>
+            <button class="btn btn-outline" type="button" onclick="openItinerary('${p.id}')">Itinerary</button>
+            <a class="btn btn-whatsapp" href="${buildWhatsAppUrl(`Hi Fly to Kashmir, please share all the info for: ${p.title} (${p.duration}).`)}" target="_blank" rel="noopener">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
             </a>
           </div>
         </div>
@@ -274,16 +307,8 @@ function renderFaqs() {
 }
 
 function updateQuoteEstimate() {
-  const pkg = document.getElementById("qPackage").value;
-  const days = Number(document.getElementById("qDays").value || 5);
-  const guests = Math.max(1, Number(document.getElementById("qGuests").value || 2));
-  const tier = document.getElementById("qTier").value;
-
-  const basePerDay = { "kashmir-classic": 2800, honeymoon: 3300, family: 3100, ladakh: 3600 }[pkg] || 2900;
-  const tierMult = { budget: 0.85, premium: 1.0, luxury: 1.42 }[tier] || 1.0;
-  const groupDisc = guests >= 4 ? 0.9 : 1.0;
-  const estimate = Math.round((basePerDay * days * tierMult * groupDisc) / 100) * 100 - 1;
-  document.getElementById("estimateValue").textContent = `₹${estimate.toLocaleString("en-IN")} / person`;
+  const el = document.getElementById("estimateValue");
+  if (el) el.textContent = "You will get all the info.";
 }
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -321,8 +346,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const guests = document.getElementById("qGuests").value;
     const tier = document.getElementById("qTier").selectedOptions[0].textContent;
     const phone = document.getElementById("qPhone").value.trim();
-    const est = document.getElementById("estimateValue").textContent;
-    const msg = `Hi Fly to Kashmir! Please send a detailed quote:\n• Package: ${pkgText}\n• Duration: ${days} Days\n• Travelers: ${guests}\n• Stay: ${tier}\n• Website Estimate: ${est}\n• My Phone: ${phone}`;
+    const msg = `Hi Fly to Kashmir! Please send all the info for:\n• Package: ${pkgText}\n• Duration: ${days} Days\n• Travelers: ${guests}\n• Stay: ${tier}\n• My Phone: ${phone}`;
     window.open(buildWhatsAppUrl(msg), "_blank", "noopener");
   });
 
