@@ -4,9 +4,9 @@
  * ============================================================================ */
 const SITE_CONFIG = {
   brandName: "Fly to Kashmir",
-  phoneDisplay: "+91 84929 22783",
-  phoneTel: "+918492922783",
-  whatsappDigits: "918492922783",
+  phoneDisplay: "+91 60057 03974",
+  phoneTel: "+916005703974",
+  whatsappDigits: "916005703974",
   email: "hello@flytokashmir.in",
   address: "Tarzoo - Sopore Rd, Amberpora, Sopore, Jammu & Kashmir 193201",
   regBadge: "J&K Tourism Reg: Update With Your Reg ID"
