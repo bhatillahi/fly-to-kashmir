@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bhatillahi.github.io/fly-to-kashmir/sitemap.xml
