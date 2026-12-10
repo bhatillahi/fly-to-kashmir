@@ -103,11 +103,6 @@ const FLEET_DATA = {
     { name: "SUV (Toyota Innova / Maruti Ertiga)", desc: "4–6 Passengers • Comfortable Family Mountain Trips", rate: "₹3,600 / day" },
     { name: "Premium SUV (Innova Crysta)", desc: "6–7 Passengers • Extra Legroom & Highway Comfort", rate: "₹4,500 / day" },
     { name: "Tempo Traveller (12–17 Seater)", desc: "Large Groups & Friends • Pushback Seats & Roof Carrier", rate: "₹6,500 / day" }
-  ],
-  selfdrive: [
-    { name: "Hatchback / Compact (Swift / Baleno)", desc: "Valid DL + Aadhaar • Security Deposit Applies", rate: "₹1,800 / day" },
-    { name: "Compact SUV (Brezza / Nexon)", desc: "Ideal for Gulmarg, Pahalgam & Sonamarg Highways", rate: "₹2,800 / day" },
-    { name: "4x4 / High-Clearance SUV (Scorpio / Thar)", desc: "For experienced hill drivers • Full fuel transparency", rate: "₹4,200 / day" }
   ]
 };
 
@@ -236,10 +231,10 @@ function closeItinerary() {
   modal.setAttribute("aria-hidden", "true");
 }
 
-function renderFleet(mode = "driver") {
+function renderFleet() {
   const container = document.getElementById("fleetList");
   if (!container) return;
-  const rows = FLEET_DATA[mode] || FLEET_DATA.driver;
+  const rows = FLEET_DATA.driver;
   container.innerHTML = rows
     .map(
       (r) => `
@@ -250,7 +245,7 @@ function renderFleet(mode = "driver") {
         </div>
         <div class="fleet-rate">
           <strong>${r.rate}</strong>
-          <a href="${buildWhatsAppUrl(`Hi Fly to Kashmir, please share availability for ${r.name} (${mode === "driver" ? "With Driver" : "Self-Drive"}).`)}" target="_blank" rel="noopener" style="font-size: 0.78rem; color: var(--ocean); font-weight: 700;">Book →</a>
+          <a href="${buildWhatsAppUrl(`Hi Fly to Kashmir, please share availability for ${r.name} (With Local Driver).`)}" target="_blank" rel="noopener" style="font-size: 0.78rem; color: var(--ocean); font-weight: 700;">Book →</a>
         </div>
       </div>`
     )
@@ -294,7 +289,7 @@ function updateQuoteEstimate() {
 document.addEventListener("DOMContentLoaded", () => {
   applyConfig();
   renderPackages("all");
-  renderFleet("driver");
+  renderFleet();
   renderFaqs();
   updateQuoteEstimate();
 
@@ -311,14 +306,6 @@ document.addEventListener("DOMContentLoaded", () => {
       document.querySelectorAll("#pkgFilters .filter-tab").forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
       renderPackages(btn.getAttribute("data-filter"));
-    });
-  });
-
-  document.querySelectorAll("#fleetTabs .fleet-tab").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll("#fleetTabs .fleet-tab").forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      renderFleet(btn.getAttribute("data-fleet"));
     });
   });
 

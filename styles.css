@@ -704,7 +704,7 @@ img {
   color: var(--muted);
 }
 
-/* Split Spotlight (Houseboats + Cab & Self-Drive) */
+/* Split Spotlight (Houseboats + Private Cabs) */
 .spotlight-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
