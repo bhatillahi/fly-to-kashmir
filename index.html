@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fly to Kashmir | Kashmir Tour Packages, Houseboats &amp; Private Cabs</title>
+  <meta name="description" content="Explore customizable Kashmir tour packages, Dal Lake heritage houseboats, and verified private cab & self-drive services with Fly to Kashmir." />
+  <link rel="icon" href="assets/logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-group">
+        <span class="top-bar-item"><i class="fa-solid fa-location-dot"></i> <span data-cfg="address">Srinagar &amp; Sopore, Jammu &amp; Kashmir</span></span>
+        <a class="top-bar-item" data-cfg-href="tel" href="tel:+918492922783"><i class="fa-solid fa-phone"></i> <span data-cfg="phoneDisplay">+91 84929 22783</span></a>
+        <a class="top-bar-item" data-cfg-href="mailto" href="mailto:hello@flytokashmir.in"><i class="fa-solid fa-envelope"></i> <span data-cfg="email">hello@flytokashmir.in</span></a>
+      </div>
+      <div class="top-bar-group">
+        <span class="top-badge"><i class="fa-solid fa-shield-halved"></i> Local Kashmir Ground Team • 24/7 Support</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/logo.png" alt="Fly to Kashmir logo" class="brand-img" />
+        <div class="brand-text">
+          <strong>Fly to Kashmir</strong>
+          <span>Tours • Houseboats • Cabs</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#cabs">Cabs &amp; Self-Drive</a></li>
+        <li><a href="#houseboats">Houseboats</a></li>
+        <li><a href="#about">Why Us</a></li>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn-navy" data-cfg-href="tel" href="tel:+918492922783"><i class="fa-solid fa-phone"></i> Call Now</a>
+        <a class="btn btn-gold" href="#quick-quote"><i class="fa-solid fa-paper-plane"></i> Plan My Trip</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-pill"><i class="fa-solid fa-mountain-sun"></i> Trusted Local Kashmir Travel Specialists</div>
+        <h1>Experience <span>Kashmir</span> With Transparent Pricing &amp; Local Care</h1>
+        <p class="hero-lead">
+          From Dal Lake sunrise Shikara rides and walnut-wood houseboats to snow-covered Gulmarg slopes and private Innova Crysta road trips — built by locals on the ground in Kashmir.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#packages" class="btn btn-gold"><i class="fa-solid fa-compass"></i> Explore Packages</a>
+          <a href="#contact" class="btn btn-whatsapp" id="heroWaBtn"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-chip">
+            <strong>Custom Trips</strong>
+            <span>Tailored to Your Dates</span>
+          </div>
+          <div class="stat-chip">
+            <strong>Named Hotels</strong>
+            <span>Upfront — No Surprises</span>
+          </div>
+          <div class="stat-chip">
+            <strong>Direct Cabs</strong>
+            <span>Sedan, SUV &amp; Tempo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Instant Quote Card -->
+      <div class="quote-card" id="quick-quote">
+        <h2>Get Instant Kashmir Trip Estimate</h2>
+        <p class="quote-sub">Pick your plan details below — we will send exact hotel names &amp; cab quote on WhatsApp.</p>
+        <form id="quoteForm" class="form-grid">
+          <div class="form-group full">
+            <label for="qPackage">Tour Style</label>
+            <select id="qPackage" class="form-control">
+              <option value="kashmir-classic">Classic Kashmir (Srinagar • Gulmarg • Pahalgam • Sonamarg)</option>
+              <option value="honeymoon">Kashmir Honeymoon Special (Houseboat + Candlelight)</option>
+              <option value="family">Kashmir Family Retreat (Comfort Hotels + SUV)</option>
+              <option value="ladakh">Kashmir + Ladakh Road Expedition</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="qDays">Duration</label>
+            <select id="qDays" class="form-control">
+              <option value="4">3 Nights / 4 Days</option>
+              <option value="5" selected>4 Nights / 5 Days</option>
+              <option value="6">5 Nights / 6 Days</option>
+              <option value="7">6 Nights / 7 Days</option>
+              <option value="8">7 Nights / 8 Days</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="qGuests">Travelers</label>
+            <input type="number" id="qGuests" class="form-control" min="1" max="30" value="2" />
+          </div>
+          <div class="form-group">
+            <label for="qTier">Stay Category</label>
+            <select id="qTier" class="form-control">
+              <option value="budget">Budget Deluxe (3★)</option>
+              <option value="premium" selected>Comfort Heritage (4★ + Houseboat)</option>
+              <option value="luxury">Luxury Boutique (5★)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="qPhone">WhatsApp Number</label>
+            <input type="tel" id="qPhone" class="form-control" placeholder="+91 98XXXXXXXX" required />
+          </div>
+          <div class="form-group full">
+            <div class="estimate-box">
+              <span>Estimated Starting Package</span>
+              <strong id="estimateValue">₹14,999 / person</strong>
+            </div>
+          </div>
+          <div class="form-group full">
+            <button type="submit" class="btn btn-whatsapp" style="width: 100%; padding: 13px;">
+              <i class="fa-brands fa-whatsapp"></i> Send Custom Quote Request
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Trust Strip -->
+  <div class="container trust-strip-wrap">
+    <div class="trust-strip">
+      <div class="trust-item">
+        <div class="trust-icon"><i class="fa-solid fa-hotel"></i></div>
+        <div>
+          <strong>Exact Hotel List</strong>
+          <span>Confirmed names on paper</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><i class="fa-solid fa-car-side"></i></div>
+        <div>
+          <strong>Verified Local Drivers</strong>
+          <span>Mountain-experienced chauffeurs</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+        <div>
+          <strong>Zero Hidden Costs</strong>
+          <span>Tolls &amp; parking clearly stated</span>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon"><i class="fa-solid fa-headset"></i></div>
+        <div>
+          <strong>24/7 Local Support</strong>
+          <span>Real-time weather rerouting</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Explore Packages Section -->
+  <section class="section" id="packages">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Best-Selling Itineraries</span>
+        <h2>Explore Kashmir &amp; Ladakh Tour Packages</h2>
+        <p>Every package includes private cab transfers, curated stays, daily breakfast &amp; dinner, and full on-trip local assistance.</p>
+      </div>
+
+      <div class="filter-tabs" id="pkgFilters">
+        <button class="filter-tab active" data-filter="all">All Packages</button>
+        <button class="filter-tab" data-filter="budget">Budget &amp; Quick</button>
+        <button class="filter-tab" data-filter="honeymoon">Honeymoon</button>
+        <button class="filter-tab" data-filter="family">Family Tours</button>
+        <button class="filter-tab" data-filter="ladakh">Kashmir + Ladakh</button>
+      </div>
+
+      <div class="packages-grid" id="packagesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Our Services Section -->
+  <section class="section section-alt" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">End-to-End Travel Desk</span>
+        <h2>Everything You Need Under One Roof</h2>
+        <p>Book a complete holiday package or hire individual ground services across Srinagar, Gulmarg, Pahalgam, Sonamarg, and Ladakh.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-suitcase-rolling"></i></div>
+          <h3>Custom Holiday Packages</h3>
+          <p>Flexible 4-day to 9-day itineraries built around your flights, budget, and preferred pace — with zero rushed stops.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-ship"></i></div>
+          <h3>Dal &amp; Nigeen Houseboats</h3>
+          <p>Handpicked traditional cedarwood houseboats with heated rooms, lake-view decks, and authentic Wazwan or home-style dining.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-taxi"></i></div>
+          <h3>Private Cab &amp; Tempo Fleet</h3>
+          <p>Airport pickups, sightseeing cabs, and multi-day private SUVs (Dzire, Ertiga, Innova Crysta, 12–17 Seater Tempo).</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-key"></i></div>
+          <h3>Self-Drive Car Rentals</h3>
+          <p>Clean, insured vehicles for independent travelers with simple Aadhaar + Driving License verification and clear fuel policies.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-cable-car"></i></div>
+          <h3>Gulmarg Gondola Guidance</h3>
+          <p>Timely slot assistance for Phase 1 &amp; Phase 2 Gondola tickets, snow-gear guidance, and winter 4x4 chain-cab transfers.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fa-solid fa-bed"></i></div>
+          <h3>Verified Hotels &amp; Resorts</h3>
+          <p>Directly contracted properties in Srinagar, Pahalgam, and Gulmarg — exact hotel names shared before any advance payment.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Houseboat Spotlight -->
+  <section class="section" id="houseboats">
+    <div class="container spotlight-grid">
+      <div class="spotlight-img">
+        <img src="assets/houseboat.jpg" alt="Traditional carved wooden houseboat on Dal Lake Kashmir" />
+      </div>
+      <div>
+        <span class="section-kicker">Signature Kashmir Stay</span>
+        <h2 style="font-size: 2rem; color: var(--navy); margin: 0 0 12px;">Heritage Houseboats on Dal &amp; Nigeen Lake</h2>
+        <p style="color: var(--muted); margin: 0 0 18px;">
+          Spend an unforgettable evening gliding on a private Shikara and waking up to misty Himalayan reflections right outside your carved walnut-wood balcony.
+        </p>
+        <div class="fleet-list">
+          <div class="fleet-row">
+            <div>
+              <strong>Deluxe Dal Lake Houseboat</strong>
+              <span>1-Hour Shikara Ride + Breakfast &amp; Dinner Included</span>
+            </div>
+            <div class="fleet-rate">
+              <strong>₹4,500+</strong>
+              <span>per night</span>
+            </div>
+          </div>
+          <div class="fleet-row">
+            <div>
+              <strong>Luxury Nigeen Lake Heritage Suite</strong>
+              <span>Peaceful setting, central heating &amp; lakefront veranda</span>
+            </div>
+            <div class="fleet-rate">
+              <strong>₹7,999+</strong>
+              <span>per night</span>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top: 18px;">
+          <a href="#quick-quote" class="btn btn-navy"><i class="fa-solid fa-calendar-check"></i> Check Houseboat Availability</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cabs & Self-Drive Section -->
+  <section class="section section-alt" id="cabs">
+    <div class="container spotlight-grid">
+      <div>
+        <span class="section-kicker">Transparent Ground Transport</span>
+        <h2 style="font-size: 2rem; color: var(--navy); margin: 0 0 12px;">Kashmir Cab Services &amp; Self-Drive Rentals</h2>
+        <p style="color: var(--muted); margin: 0 0 16px;">
+          Compare chauffeur-driven sightseeing vehicles or self-drive cars with clear daily rates and no hidden driver-allowance surprises.
+        </p>
+
+        <div class="fleet-tabs" id="fleetTabs">
+          <button class="fleet-tab active" data-fleet="driver">With Local Driver</button>
+          <button class="fleet-tab" data-fleet="selfdrive">Self-Drive Rental</button>
+        </div>
+
+        <div class="fleet-list" id="fleetList"></div>
+      </div>
+      <div class="spotlight-img">
+        <img src="assets/cab.jpg" alt="Private SUV touring Kashmir mountain roads" />
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Why Choose Us -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div>
+        <span class="section-kicker">About Fly to Kashmir</span>
+        <h2 style="font-size: 2.1rem; color: var(--navy); margin: 0 0 14px;">Local Roots. Honest Itineraries. Zero Middlemen.</h2>
+        <p style="color: var(--muted); margin: 0 0 16px;">
+          Unlike distant call-center aggregators that resell bookings at high markups, <strong>Fly to Kashmir</strong> operates directly out of Kashmir. When snowfall closes a pass or flights shift, our local coordinators adjust your route and stays in real time.
+        </p>
+        <p style="color: var(--muted); margin: 0;">
+          Before you pay any booking advance, you receive a written confirmation listing exact hotel names, cab category, inclusions, union-cab rules for Pahalgam/Sonamarg, and clear cancellation terms.
+        </p>
+      </div>
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <strong>1. Upfront Hotel Names</strong>
+          <p>Never get surprised by vague "or similar" hotel downgrades at check-in.</p>
+        </div>
+        <div class="pillar-card">
+          <strong>2. Dedicated Coordinator</strong>
+          <p>One local WhatsApp contact from Srinagar Airport pickup until your departure.</p>
+        </div>
+        <div class="pillar-card">
+          <strong>3. Mountain-Trained Drivers</strong>
+          <p>Polite, verified chauffeurs familiar with snow chains and valley routes.</p>
+        </div>
+        <div class="pillar-card">
+          <strong>4. Custom Pacing</strong>
+          <p>Add Doodhpathri, Yusmarg, Gurez, or offbeat meadows at fair local prices.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sample Testimonials (Replace with real client reviews before launch) -->
+  <section class="section section-alt" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Traveler Experience</span>
+        <h2>Designed for 5-Star Guest Satisfaction</h2>
+        <p>Sample layout cards — replace these with your own verified Google &amp; WhatsApp client testimonials before publishing.</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"Smooth Srinagar pickup, exact hotel names as promised, and quick help when weather delayed our Gulmarg plan. Highly recommended."</p>
+          <div class="review-meta">
+            <strong>Sample Guest Review #1</strong>
+            <span>5N/6D Family Trip • Delhi</span>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"Loved our Nigeen Lake houseboat stay and private Innova ride to Pahalgam. Clean car, polite driver, and zero hidden charges."</p>
+          <div class="review-meta">
+            <strong>Sample Guest Review #2</strong>
+            <span>4N/5D Couple Trip • Mumbai</span>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"Transparent pricing from day one. They clearly explained Pahalgam local union cabs beforehand so there were no surprises on site."</p>
+          <div class="review-meta">
+            <strong>Sample Guest Review #3</strong>
+            <span>6N/7D Group Tour • Bengaluru</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-kicker">Good to Know</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Clear answers on Kashmir travel rules, SIM cards, Gondola tickets, and local union cabs.</p>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- 24/7 Connect CTA -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="connect-box">
+        <div>
+          <h2>Ready to Plan Your Kashmir Trip?</h2>
+          <p>Speak directly with our local Kashmir travel desk for honest hotel availability, current snow conditions, and custom family/couple pricing.</p>
+          <div class="connect-list">
+            <div><i class="fa-solid fa-location-dot" style="color: var(--gold);"></i> <span data-cfg="address">Srinagar &amp; Sopore, Jammu &amp; Kashmir</span></div>
+            <div><i class="fa-solid fa-phone" style="color: var(--gold);"></i> <span data-cfg="phoneDisplay">+91 84929 22783</span></div>
+            <div><i class="fa-solid fa-envelope" style="color: var(--gold);"></i> <span data-cfg="email">hello@flytokashmir.in</span></div>
+            <div><i class="fa-solid fa-clock" style="color: var(--gold);"></i> 24/7 WhatsApp &amp; Phone Trip Support</div>
+          </div>
+        </div>
+        <form class="connect-form" id="callbackForm">
+          <strong style="font-size: 1.08rem;">Request a Free Callback</strong>
+          <input type="text" id="cName" class="form-control" placeholder="Your Full Name" required />
+          <input type="tel" id="cPhone" class="form-control" placeholder="WhatsApp / Mobile Number" required />
+          <input type="text" id="cMonth" class="form-control" placeholder="Travel Month &amp; Group Size (e.g., May, 4 Adults)" />
+          <button type="submit" class="btn btn-gold"><i class="fa-brands fa-whatsapp"></i> Get Callback on WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Fly to Kashmir</h4>
+          <p style="font-size: 0.88rem; margin: 0 0 12px;">
+            Locally operated Kashmir tour packages, heritage houseboats, and reliable private cab &amp; self-drive rentals across Jammu, Kashmir, and Ladakh.
+          </p>
+          <span class="top-badge" data-cfg="regBadge">J&amp;K Reg No: Add Your Official Reg ID</span>
+        </div>
+        <div>
+          <h4>Popular Tours</h4>
+          <ul class="footer-links">
+            <li><a href="#packages">4N/5D Classic Kashmir</a></li>
+            <li><a href="#packages">5N/6D Family &amp; Couple</a></li>
+            <li><a href="#packages">6N/7D Complete Valley</a></li>
+            <li><a href="#packages">7N/8D Kashmir &amp; Ladakh</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#houseboats">Dal &amp; Nigeen Houseboats</a></li>
+            <li><a href="#cabs">Srinagar Cab Services</a></li>
+            <li><a href="#cabs">Self-Drive Rentals</a></li>
+            <li><a href="#services">Gulmarg Gondola Help</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Direct Contact</h4>
+          <ul class="footer-links">
+            <li><a data-cfg-href="tel" href="tel:+918492922783"><span data-cfg="phoneDisplay">+91 84929 22783</span></a></li>
+            <li><a data-cfg-href="mailto" href="mailto:hello@flytokashmir.in"><span data-cfg="email">hello@flytokashmir.in</span></a></li>
+            <li><span data-cfg="address">Srinagar &amp; Sopore, Jammu &amp; Kashmir</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="yearSpan"></span> Fly to Kashmir. All original brand assets &amp; content.</span>
+        <span>Built clean &amp; copyright-free.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Itinerary Modal -->
+  <div class="modal-backdrop" id="itineraryModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="section-kicker" id="modalBadge">4N / 5D</span>
+          <h3 id="modalTitle" style="margin: 4px 0 2px; color: var(--navy);">Package Title</h3>
+          <p id="modalRoute" style="margin: 0; font-size: 0.86rem; color: var(--muted);"></p>
+        </div>
+        <button class="modal-close" id="modalCloseBtn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="modalBody"></div>
+      <div style="display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap;">
+        <a id="modalWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" style="flex: 1;">
+          <i class="fa-brands fa-whatsapp"></i> Book / Customize on WhatsApp
+        </a>
+        <button type="button" id="modalDoneBtn" class="btn btn-outline">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Desktop -->
+  <a href="#" id="floatingWa" class="floating-wa" aria-label="WhatsApp Chat"><i class="fa-brands fa-whatsapp"></i></a>
+
+  <!-- Mobile Sticky Action Bar -->
+  <div class="mobile-sticky-bar">
+    <a class="btn btn-navy" data-cfg-href="tel" href="tel:+918492922783"><i class="fa-solid fa-phone"></i> Call Now</a>
+    <a class="btn btn-whatsapp" id="mobileWaBtn" href="#"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
